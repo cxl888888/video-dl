@@ -1,0 +1,9 @@
+# 视频下载工具依赖
+# pip install -r requirements.txt
+
+yt-dlp>=2024.0.0          # B站下载引擎
+patchright>=1.61          # 抖音（反检测浏览器，主动触发 API）
+playwright>=1.49          # 小红书（浏览器降级/登录）
+requests>=2.31            # 小红书 / 智慧教育（HTTP 请求）
+Pillow>=10.0              # 小红书图片 → PDF 合并
+pycryptodome>=3.20        # 智慧教育（HLS AES-128 密钥解密）

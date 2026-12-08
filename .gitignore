@@ -1,0 +1,29 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+
+# Credentials and browser profiles
+bili_cookies.txt
+.video_dl_dy_profile/
+.video_dl_xhs_profile/
+
+# Downloads and intermediate files
+downloads/
+.smartedu_tmp_*/
+*.part
+*.part-*
+*.ytdl
+*.mp4
+*.mkv
+*.webm
+*.flv
+小红书_*/
+小红书_*.pdf
+
+# Optional local printing tool and its settings
+SumatraPDF.exe
+SumatraPDF-settings.txt
